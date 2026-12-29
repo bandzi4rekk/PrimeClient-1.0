@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "id": "primemod",
+  "id": "primeclient",
   "version": "${version}",
-  "name": "PrimeMod",
-  "description": "PrimeMod - HUDs, FPS boost, sky effects, kill effect, hitboxes.",
+  "name": "PrimeClient",
+  "description": "PrimeClient - HUDs, FPS boost, sky effects, kill effect, hitboxes.",
   "authors": ["You"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": ["pl.primemod.PrimeMod"]
+    "client": ["pl.primeclient.PrimeClient"]
   },
-  "mixins": ["primemod.mixins.json"],
+  "mixins": ["primeclient.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.10",
     "minecraft": "~1.21.4",
